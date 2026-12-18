@@ -1,24 +1,22 @@
 import streamlit as st
 
-st.set_page_config(page_title="AI Prediction", layout="wide")
-st.html("""
-<style>
-    [data-testid="stHeader"] { display: none; }
-    [data-testid="stMainBlockContainer"] { padding: 0; max-width: none; }
-    [data-testid="stElementContainer"]:has(> iframe[title="AI Prediction"]) {
-        min-height: calc(100dvh - 3.5rem) !important;
-        height: calc(100dvh - 3.5rem) !important;
-        max-height: none !important;
-    }
-    iframe[title="AI Prediction"] { display: block; height: 100%; border: 0; }
-    .prediction-links { text-align: center; font-size: 0.95rem; }
-    .prediction-links a { color: inherit; text-decoration: underline; }
-</style>
-""")
-st.iframe("https://aiprediction.io/", alt="AI Prediction")
+st.set_page_config(page_title="AI Prediction", layout="centered")
 
-st.html("""
-<nav class="prediction-links" aria-label="AI Prediction links">
-    <a href="https://aiprediction.io/" target="_blank" rel="noopener">AI Prediction</a>
-</nav>
+st.title("AI Prediction", anchor=False)
+st.markdown("""
+Ask a question in plain language about a decision you’re facing.
+AI Prediction compares possible outcomes, explains which one looks most likely,
+and shows where the evidence is thin.
+
+> Should I sell my meal planning guide for $9 or offer a free week first?
+
+In this example, 41 of 212 visitors downloaded a free grocery list.
+That shows interest, but how many would pay for a meal plan?
+The report recommends starting with the $9 guide to find out.
+
+You can explore the reasoning from different perspectives, then ask a
+follow-up question like “What if I only make two sales in the first week?”
+to see how that changes the recommendation.
+
+[Try AI Prediction for free](https://aiprediction.io/) — no sign-up or card required.
 """)
