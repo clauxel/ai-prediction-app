@@ -6,7 +6,9 @@ st.html("""
     [data-testid="stHeader"] { display: none; }
     [data-testid="stMainBlockContainer"] { padding: 0; max-width: none; }
     [data-testid="stElementContainer"]:has(> iframe[title="AI Prediction"]) {
-        height: calc(100dvh - 3.5rem);
+        min-height: calc(100dvh - 3.5rem) !important;
+        height: calc(100dvh - 3.5rem) !important;
+        max-height: none !important;
     }
     iframe[title="AI Prediction"] { display: block; height: 100%; border: 0; }
     .prediction-links { text-align: center; font-size: 0.95rem; }
